@@ -1,0 +1,45 @@
+.circle1, .circle2, .circle3, .circle4 {
+    position: fixed;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    animation: upAndDown 2s infinite;
+}
+.circle1 {
+    background-color: rgb(63, 215, 218);
+    right: 200px;
+    top: 200px;
+    animation-delay: 0s;
+}   
+
+.circle2 {
+    background-color: black;
+    right: 450px;
+    top: 200px;
+    animation-delay: 0.5s;
+}
+.circle3 {
+    background-color: pink;
+    right: 700px;
+    top: 200px;
+    animation-delay: 1s;
+}
+
+.circle4 {
+    background-color: red;
+    right: 950px;
+    top: 200px;   
+    animation-delay: 1.5s;
+}
+
+@keyframes upAndDown {
+    0% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(300px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
